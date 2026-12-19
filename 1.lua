@@ -625,7 +625,7 @@ _G.SanzState = _G.SanzState or {
     PrevGraphicsState = {}
 }
 
-local limitTime = os.time({ year = 2026, month = 12, day = 19, hour = 12, min = 10, sec = 0 })
+local limitTime = os.time({ year = 2026, month = 12, day = 21, hour = 12, min = 10, sec = 0 })
 local currentTime = os.time(os.date("!*t"))
 local isExpired = false
 
